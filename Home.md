@@ -11,5 +11,5 @@ popular SFM/MVS related software:
 * [Pix4d](https://pix4d.com/)
 * [Agisoft](http://www.agisoft.com/)  
 ### Use GIS related software to generate shape file for plot segmentation.   
-[gen_shape_plot](https://github.com/oceam/UAVPP/wiki/5.-gen_shape_plot)
+[gen_shape_plot](https://github.com/oceam/UAVPP/wiki/5.-generate_shape_for_plot)
 
