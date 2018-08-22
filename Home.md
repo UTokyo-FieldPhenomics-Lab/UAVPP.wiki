@@ -15,4 +15,4 @@ popular SFM/MVS related software:
 ### 5. Use GIS related software to generate shape file for plot segmentation.   
 [gen_shape_plot](https://github.com/oceam/UAVPP/wiki/5.-generate_shape_for_plot)
 ### 6. Related Links
-### 7. Experiences we had 
+### 7. Experiences 
