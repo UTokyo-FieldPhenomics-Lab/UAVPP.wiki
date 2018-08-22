@@ -3,13 +3,13 @@ Steps for a successful UAV Flight over breeding field.
 
 ###
 ###
-### Use Mission Planner to design flight course.
+### 3. Use Mission Planner to design flight course.
 [Mission Planner](https://github.com/oceam/UAVPP/wiki/3.-Mission_Planner)
 ### Use SFM/MVS related software to generate Point Cloud, Orthomosaic, DSM and so on.  
 popular SFM/MVS related software:
 * [OpenSFM](https://cesiumjs.org/demos/opensfm/)
 * [Pix4d](https://pix4d.com/)
 * [Agisoft](http://www.agisoft.com/)  
-### Use GIS related software to generate shape file for plot segmentation.   
+### 5. Use GIS related software to generate shape file for plot segmentation.   
 [gen_shape_plot](https://github.com/oceam/UAVPP/wiki/5.-generate_shape_for_plot)
 
