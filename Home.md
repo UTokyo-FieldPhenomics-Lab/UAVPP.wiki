@@ -6,7 +6,7 @@ Steps for a successful UAV Flight over breeding field.
 ### 2. Use Mission Planner to design flight course.
 [Mission Planner](https://github.com/oceam/UAVPP/wiki/2.-Mission_Planner)
 ### 3. Start the flight and collect images from field
-[Flight]()
+[Flight](https://github.com/oceam/UAVPP/wiki/3.-Flight)
 ### 4. Use SFM/MVS related software to generate Point Cloud, Orthomosaic, DSM and so on.  
 popular SFM/MVS related software:
 * [OpenSFM](https://cesiumjs.org/demos/opensfm/)
