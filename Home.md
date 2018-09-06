@@ -12,7 +12,7 @@ popular SFM/MVS related software:
 * [OpenSFM](https://cesiumjs.org/demos/opensfm/)
 * [Pix4d](https://pix4d.com/)
 * [Agisoft](http://www.agisoft.com/)  
-### 5. Use GIS related software to generate shape file for plot segmentation.   
-*[gen_shape_plot_arcGIS](https://github.com/oceam/UAVPP/wiki/5.-generate_shape_for_plot)
+### 5. Use GIS related software to generate shape file for plot segmentation:
+* [gen_shape_plot_arcGIS](https://github.com/oceam/UAVPP/wiki/5.1-Generate_shape_for_plot_ArcGIS)
 ### 6. Related Links
 ### 7. Experiences 
