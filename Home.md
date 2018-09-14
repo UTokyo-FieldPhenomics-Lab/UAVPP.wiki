@@ -7,13 +7,19 @@ Steps for a successful UAV Flight over breeding field.
 [Mission Planner](https://github.com/oceam/UAVPP/wiki/2.-Mission_Planner)
 ### 3. Start the flight and collect images from field
 [Flight](https://github.com/oceam/UAVPP/wiki/3.-Flight)
-### 4. Use SFM/MVS related software to generate Point Cloud, Orthomosaic, DSM and so on.  
+### 4. Use SFM/MVS related software to generate Point Cloud, Orthomosaic, DSM, Reflectance map and so on.  
 popular SFM/MVS related software:
 * [OpenSFM](https://cesiumjs.org/demos/opensfm/)
 * [Pix4d](https://pix4d.com/)
-* [Agisoft](http://www.agisoft.com/)  
+  * [How to Process RedEdge Data in Pix4D](https://support.micasense.com/hc/en-us/articles/115000831714-How-to-Process-RedEdge-Data-in-Pix4D)
+* [Agisoft](http://www.agisoft.com/)
+  * [Process RedEdge data in Agisoft Photoscan](https://support.micasense.com/hc/en-us/articles/360002693373-Process-RedEdge-data-in-Agisoft-Photoscan) 
+ 
 ### 5. Use GIS related software to generate shape file for plot segmentation:
 * [gen_shape_plot_ArcGIS](https://github.com/oceam/UAVPP/wiki/5.1-Generate_shape_for_plot_ArcGIS)
 * [gen_shape_plot_QGIS](https://github.com/oceam/UAVPP/wiki/5.2-Generate-a-shp-file-with-QGIS)
 ### 6. Related Links
+#### Multi-spectral Cameras
+  * [The Importance of Radiometric Calibration](https://support.micasense.com/hc/en-us/articles/115002327753-The-Importance-of-Radiometric-Calibration)
+  * [RedEdge Camera Radiometric Calibration Model](https://support.micasense.com/hc/en-us/articles/115000351194-RedEdge-Camera-Radiometric-Calibration-Model)
 ### 7. Experiences 
