@@ -19,7 +19,9 @@ popular SFM/MVS related software:
 * [gen_shape_plot_ArcGIS](https://github.com/oceam/UAVPP/wiki/5.1-Generate_shape_for_plot_ArcGIS)
 * [gen_shape_plot_QGIS](https://github.com/oceam/UAVPP/wiki/5.2-Generate-a-shp-file-with-QGIS)
 
-### 6. Segment plots from orthomosaic to individual images.
+### 6. Use image analysis to automatically segment plots:
+
+### 7. Segment plots from orthomosaic to individual images.
 * [to orthomosaic based plots]
 * [to original image based plots]
 
