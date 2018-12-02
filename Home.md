@@ -18,8 +18,13 @@ popular SFM/MVS related software:
 ### 5. Use GIS related software to generate shape file for plot segmentation:
 * [gen_shape_plot_ArcGIS](https://github.com/oceam/UAVPP/wiki/5.1-Generate_shape_for_plot_ArcGIS)
 * [gen_shape_plot_QGIS](https://github.com/oceam/UAVPP/wiki/5.2-Generate-a-shp-file-with-QGIS)
-### 6. Related Links
+
+### 6. Segment plots from orthomosaic to individual images.
+* [to orthomosaic based plots]
+* [to original image based plots]
+
+### . Related Links
 #### Multi-spectral Cameras
   * [The Importance of Radiometric Calibration](https://support.micasense.com/hc/en-us/articles/115002327753-The-Importance-of-Radiometric-Calibration)
   * [RedEdge Camera Radiometric Calibration Model](https://support.micasense.com/hc/en-us/articles/115000351194-RedEdge-Camera-Radiometric-Calibration-Model)
-### 7. Experiences 
+### . Experiences 
