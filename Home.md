@@ -11,7 +11,7 @@ Steps for a successful UAV Flight over breeding field.
 popular SFM/MVS related software:
 * [OpenSFM](https://cesiumjs.org/demos/opensfm/)
 * [Pix4d](https://pix4d.com/)
-  * [How to Process RedEdge Data in Pix4D](https://support.micasense.com/hc/en-us/articles/115000831714-How-to-Process-RedEdge-Data-in-Pix4D)
+  * [Tips][How to Process RedEdge Data in Pix4D](https://support.micasense.com/hc/en-us/articles/115000831714-How-to-Process-RedEdge-Data-in-Pix4D)
 * [Agisoft](http://www.agisoft.com/)
   * [Process RedEdge data in Agisoft Photoscan](https://support.micasense.com/hc/en-us/articles/360002693373-Process-RedEdge-data-in-Agisoft-Photoscan) 
  
