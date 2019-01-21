@@ -12,7 +12,7 @@ popular SFM/MVS related software:
 * [OpenSFM](https://cesiumjs.org/demos/opensfm/)
 * [Pix4d](https://pix4d.com/)
   * [Tips](https://github.com/UTokyo-FieldPhenomics-Lab/UAVPP/wiki/4.2-Tips-of-using-Pix4D)
-* [Agisoft](http://www.agisoft.com/)
+* [Agisoft](http://www.agisoft.com/) name Changed to "Metashape" 2019 
   * [Process RedEdge data in Agisoft Photoscan](https://support.micasense.com/hc/en-us/articles/360002693373-Process-RedEdge-data-in-Agisoft-Photoscan) 
  
 ### 5. Use GIS related software to generate shape file for plot segmentation:
