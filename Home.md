@@ -29,6 +29,7 @@ popular SFM/MVS related software:
 
 ### . Related Links
 #### Public Policy over the world [link](https://foxnomad.com/2017/07/25/map-shows-drone-laws-every-country-world-updated-regularly/)
+#### [PhenoFlyPlanningTool]https://gitlab.ethz.ch/crop_phenotyping/PhenoFlyPlanningTool
 #### Multi-spectral Cameras
   * [The Importance of Radiometric Calibration](https://support.micasense.com/hc/en-us/articles/115002327753-The-Importance-of-Radiometric-Calibration)
   * [RedEdge Camera Radiometric Calibration Model](https://support.micasense.com/hc/en-us/articles/115000351194-RedEdge-Camera-Radiometric-Calibration-Model)
