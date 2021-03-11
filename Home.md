@@ -38,5 +38,5 @@ demo source code available [here](https://)
 ### . Experiences 
  * [how to make good point cloud]
  * [Experience of using GCP] 
- * [fly P4RTK/P4M Manual by Ken]()
+ * [fly P4RTK/P4M Manual by Ken](https://github.com/oceam/UAVPP/blob/master/operation_uav_case1_jp.md)
 
