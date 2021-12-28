@@ -20,6 +20,7 @@ popular SFM/MVS related software:
 ### 5. Use GIS related software to generate shape file for plot segmentation:
 * [gen_shape_plot_ArcGIS](https://github.com/oceam/UAVPP/wiki/5.1-Generate_shape_for_plot_ArcGIS)
 * [gen_shape_plot_QGIS](https://github.com/oceam/UAVPP/wiki/5.2-Generate-a-shp-file-with-QGIS)
+* [gen_shape_whole_map_QGIS](https://github.com/oceam/UAVPP/wiki/5.3-Generate-a-whole-map-shp-file-with-QGIS)
 * [Use image analysis to automatically segment plots]: [Easy micro-plot extraction: a pre-processing tool to extract quality micro-plot images for UAV-based high-throughput field phenotyping](https://github.com/oceam/EasyMPE)
 * [EasyIDP (Easy Intermediate Data Processor)](https://github.com/UTokyo-FieldPhenomics-Lab/EasyIDP)
 ### 6. Phenotyping ! 
